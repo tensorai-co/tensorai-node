@@ -16,7 +16,7 @@
     "build": "tsc -p tsconfig.build.json",
     "check": "tsc",
     "test": "node --test",
-    "prepack": "npm run build"
+    "prepare": "npm run build"
   },
   "devDependencies": { "@types/node": "^24.0.0", "typescript": "^6.0.0" }
 }
