@@ -2,7 +2,7 @@
   "name": "tensorai",
   "version": "0.1.0",
   "description": "The TypeScript and JavaScript library for the TensorAI API",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "homepage": "https://tensorai.co",
   "repository": "github:tensorai-co/tensorai-node",
   "keywords": ["tensorai", "llm", "inference", "open models"],
@@ -18,6 +18,5 @@
     "test": "node --test",
     "prepack": "npm run build"
   },
-  "dependencies": { "openai": "^7.80.0" },
   "devDependencies": { "@types/node": "^24.0.0", "typescript": "^6.0.0" }
 }
